@@ -1,2 +1,2 @@
 # Atividade_final_repositorio
-Avaliação final de versionamento, feito por: Evelin, Layra, Giovanna.
+Avaliação final de versionamento, feito por: Evelin, Layra, Geovanna.
